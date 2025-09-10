@@ -1,0 +1,213 @@
+@import "tailwindcss";
+
+@layer base {
+:root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 221.2 83.2% 53.3%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222.2 84% 4.9%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96%;
+    --accent-foreground: 222.2 84% 4.9%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 221.2 83.2% 53.3%;
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 217.2 91.2% 59.8%;
+    --primary-foreground: 222.2 84% 4.9%;
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 224.3 76.3% 94.1%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-gray-200;
+  }
+
+  .dark * {
+    @apply border-gray-700;
+  }
+
+  body {
+    @apply bg-white text-gray-900 dark:bg-gray-900 dark:text-gray-100;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+/* Custom animations for language learning interactions */
+@layer utilities {
+  .animate-bounce-soft {
+    animation: bounce-soft 2s infinite;
+  }
+
+  .animate-pulse-success {
+    animation: pulse-success 1s ease-in-out;
+  }
+
+  .animate-shake {
+    animation: shake 0.5s ease-in-out;
+  }
+
+  @keyframes bounce-soft {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+
+  @keyframes pulse-success {
+    0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.7); }
+    70% { box-shadow: 0 0 0 10px rgba(34, 197, 94, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+  }
+
+  @keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-5px); }
+    75% { transform: translateX(5px); }
+  }
+}
+
+/* Browser Extension Attribute Cleanup */
+@layer base {
+  /* Hide browser extension elements that might interfere with layout */
+  [data-new-gr-c-s-check-loaded],
+  [data-gr-ext-installed],
+  [data-grammarly-shadow-root],
+  [data-lastpass-root-id],
+  [data-lastpass-password-id],
+  [data-lastpass-icon-visible],
+  [data-1password-fill-target],
+  [data-1password-filled],
+  [data-1password-extension-id],
+  [_firefox-extension-id],
+  [_chrome-extension-id],
+  [data-react-helmet],
+  [data-styled-components],
+  [data-styled-version],
+  [data-styled-components-is-local],
+  [data-styled-id],
+  [data-emotion],
+  [data-emotion-css],
+  [data-rh],
+  [data-lighthouse-ignored],
+  [data-new-gr-c-s-loaded],
+  [data-new-gr-c-s-loaded-at],
+  [data-grammarly-partner-attribution-id],
+  [data-grammarly-partner-attribution-value],
+  [data-grammarly-uuid],
+  [data-grammarly-mode],
+  [data-grammarly-document-type],
+  [data-grammarly-editor],
+  [data-grammarly-safari-extension],
+  [data-grammarly-chrome-extension],
+  [data-grammarly-firefox-extension],
+  [data-grammarly-edge-extension],
+  [data-grammarly-word-addin],
+  [data-grammarly-outlook-addin],
+  [data-grammarly-clientside-postpress],
+  [data-grammarly-clientside-prepress],
+  [data-grammarly-clientside-telemetry-payload],
+  [data-grammarly-clientside-telemetry-enabled],
+  [data-grammarly-clientside-telemetry-id],
+  [data-grammarly-clientside-telemetry-version],
+  [data-grammarly-clientside-telemetry-platform],
+  [data-grammarly-clientside-telemetry-browser],
+  [data-grammarly-clientside-telemetry-os],
+  [data-grammarly-clientside-telemetry-locale],
+  [data-grammarly-clientside-telemetry-timezone],
+  [data-grammarly-clientside-telemetry-screen-resolution],
+  [data-grammarly-clientside-telemetry-viewport-size],
+  [data-grammarly-clientside-telemetry-user-agent],
+  [data-grammarly-clientside-telemetry-session-id],
+  [data-grammarly-clientside-telemetry-page-load-id],
+  [data-grammarly-clientside-telemetry-page-view-id],
+  [data-grammarly-clientside-telemetry-user-id],
+  [data-grammarly-clientside-telemetry-anonymous-user-id],
+  [data-grammarly-clientside-telemetry-authenticated-user-id],
+  [data-grammarly-clientside-telemetry-experiment-id],
+  [data-grammarly-clientside-telemetry-experiment-variant],
+  [data-grammarly-clientside-telemetry-feature-flag],
+  [data-grammarly-clientside-telemetry-feature-flag-value],
+  [data-grammarly-clientside-telemetry-custom-property],
+  [data-grammarly-clientside-telemetry-custom-property-value] {
+    /* Hide these elements completely to prevent layout interference */
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+    position: absolute !important;
+    top: -9999px !important;
+    left: -9999px !important;
+    width: 0 !important;
+    height: 0 !important;
+    overflow: hidden !important;
+    z-index: -9999 !important;
+  }
+
+  /* Additional CSS to prevent browser extension interference */
+  .grammarly-disable-native-spell-check,
+  .grammarly-disable-native-spell-check * {
+    /* Ensure spellcheck is handled by our app */
+    -webkit-spell-check: false !important;
+    -moz-spell-check: false !important;
+    -ms-spell-check: false !important;
+    spell-check: false !important;
+  }
+
+  /* Prevent browser extensions from modifying our input styling */
+  input:not([data-no-browser-extension]),
+  textarea:not([data-no-browser-extension]),
+  [contenteditable]:not([data-no-browser-extension]) {
+    /* Reset any browser extension styles */
+    border: inherit !important;
+    outline: inherit !important;
+    background: inherit !important;
+    color: inherit !important;
+    font-family: inherit !important;
+    font-size: inherit !important;
+    line-height: inherit !important;
+    padding: inherit !important;
+    margin: inherit !important;
+    box-shadow: inherit !important;
+    text-shadow: inherit !important;
+    -webkit-appearance: inherit !important;
+    -moz-appearance: inherit !important;
+  }
+}

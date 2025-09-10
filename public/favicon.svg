@@ -1,0 +1,23 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="iconGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#3B82F6;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#8B5CF6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#06B6D4;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Speech bubble -->
+  <path d="M6 4C6 3.44772 6.44772 3 7 3H19C19.5523 3 20 3.44772 20 4V12C20 12.5523 19.5523 13 19 13H16L14 15L13.5 14.5C13.2239 14.2239 12.7761 14.2239 12.5 14.5L12 15L10 13H7C6.44772 13 6 12.5523 6 12V4Z"
+        fill="url(#iconGradient)"/>
+
+  <!-- Sound waves -->
+  <circle cx="9" cy="8" r="0.8" fill="#FFFFFF" opacity="0.9"/>
+  <circle cx="12" cy="8" r="1" fill="#FFFFFF" opacity="0.7"/>
+  <circle cx="15" cy="8" r="0.8" fill="#FFFFFF" opacity="0.9"/>
+  <circle cx="18" cy="8" r="0.6" fill="#FFFFFF" opacity="1"/>
+
+  <!-- Translation arrows -->
+  <path d="M10 6L12 4L14 6" stroke="#FFFFFF" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M10 10L12 12L14 10" stroke="#FFFFFF" stroke-width="1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
